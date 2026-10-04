@@ -13,20 +13,21 @@
 <body>
 <h1>FoodLens</h1>
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: March 9, 2026</p>
+<p class="updated">Last updated: October 4, 2026</p>
 
 <p>Codelantern ("we", "our", or "us") operates the FoodLens mobile application. This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our app.</p>
 
-<p>Your privacy matters to us. FoodLens stores all personal data locally on your device. We do not maintain external databases of user information.</p>
+<p>Your privacy matters to us. FoodLens stores your profile, meal history and advice locally on your device. We do not create user accounts. Our server keeps only minimal, anonymous usage records to prevent abuse of free features (see "Device Identifier &amp; Usage Limits" below).</p>
 
 <h2>Information We Collect</h2>
 <p>FoodLens collects the following types of information:</p>
 <ul>
-    <li><strong>Profile Data:</strong> Name, age, gender, height, weight, activity level, dietary goals, and country. This data is stored locally on your device and is used to calculate personalized calorie and nutrition targets.</li>
+    <li><strong>Profile Data:</strong> Name, birth year, gender, height, weight, activity level, dietary goals, country, and your answers to optional habit questions (for example, your main eating challenge). This data is stored locally on your device and is used to calculate personalized calorie and nutrition targets and to personalize advice.</li>
     <li><strong>Food Photos:</strong> Images you capture or select for nutritional analysis. These photos are sent to a third-party AI service for processing and are not stored on any external server after analysis.</li>
-    <li><strong>Meal & Nutrition Data:</strong> Food items, calorie counts, macronutrient values, and meal categorizations — including items added manually or edited by the user. All stored locally on your device.</li>
+    <li><strong>Meal &amp; Nutrition Data:</strong> Food items, calorie counts, macronutrient values, and meal categorizations — including items added manually or edited by the user. All stored locally on your device.</li>
     <li><strong>AI-Generated Advice:</strong> Nutritional advice generated based on your daily intake. Stored locally on your device.</li>
     <li><strong>User-Submitted Text:</strong> When you use the feedback feature or the AI text correction feature, the text you enter is sent to a third-party AI service for processing. This text is not stored on any external server after processing is complete.</li>
+    <li><strong>Anonymous Identifiers:</strong> An anonymous trial key and a random installation ID, used only to apply free-trial and daily usage limits. See "Device Identifier &amp; Usage Limits" below.</li>
 </ul>
 
 <h2>How We Use Your Information</h2>
@@ -38,26 +39,37 @@
     <li>To correct text using AI when you use the feedback text correction feature</li>
     <li>To display statistics and progress tracking within the app</li>
     <li>To facilitate sending feedback emails through your device's email application</li>
+    <li>To keep free features fair and prevent abuse</li>
 </ul>
 
-<h2>Data Storage & Security</h2>
+<h2>Data Storage &amp; Security</h2>
 <ul>
     <li>All personal profile data, meal history, and advice reports are stored locally on your device using SharedPreferences</li>
-    <li>No personal data is transmitted to or stored on external servers (except food photos during analysis, food item data during editing/adding, and text during AI correction)</li>
-    <li>All data sent to AI services is processed in real-time and is not retained after processing</li>
-    <li>Clearing app data or uninstalling the app permanently removes all stored information</li>
-    <li>We do not create user accounts or maintain any external user database</li>
+    <li>No personal data is transmitted to or stored on external servers (except food photos during analysis, food item data during editing/adding, text during AI correction, data used for advice generation, and the anonymous identifiers described below)</li>
+    <li>All data sent to AI services is processed in real-time and is not retained by us after processing</li>
+    <li>All data is transmitted over encrypted connections (HTTPS)</li>
+    <li>Clearing app data or uninstalling the app permanently removes all information stored on your device</li>
+    <li>We do not create user accounts; our server stores only anonymous usage counters</li>
 </ul>
+
+<h2>Device Identifier &amp; Usage Limits</h2>
+<p>To keep free features fair and prevent abuse, FoodLens sends two anonymous identifiers to our server, which runs on Google Cloud (Firebase):</p>
+<ul>
+    <li><strong>Trial key:</strong> a key derived from your device's Android ID using one-way SHA-256 hashing. It cannot be reversed to reveal your device ID and is not linked to your name or any account. Our server stores only this key, the number of free trial analyses used, and the date of last use.</li>
+    <li><strong>Installation ID:</strong> a random ID created when the app is installed, used to apply daily request limits.</li>
+</ul>
+<p>Your IP address is used by our server to limit excessive requests and may appear in standard server logs, which are deleted automatically within 30 days. These identifiers are never sold or shared with third parties. To request deletion of your usage record, email <a href="mailto:foodlenspro@gmail.com">foodlenspro@gmail.com</a>.</p>
 
 <h2>Third-Party Services</h2>
 <p>FoodLens uses the following third-party services:</p>
 <ul>
-    <li><strong>Google Gemini API (via OpenRouter):</strong> For food image recognition, nutritional analysis, food item editing and addition calculations, nutritional advice generation, and text correction. Data is sent for real-time processing and is not stored after processing is complete.</li>
+    <li><strong>Google Gemini API (via our own server on Google Cloud):</strong> For food image recognition, nutritional analysis, food item editing and addition calculations, nutritional advice generation, and text correction. Data is sent for real-time processing and is not stored by us after processing is complete.</li>
+    <li><strong>Google Cloud / Firebase:</strong> Hosts our server, which forwards requests to the Gemini API and stores the anonymous usage counters described above.</li>
     <li><strong>Google Play Billing:</strong> For managing subscription purchases. Subscription data is handled by Google Play and subject to Google's Privacy Policy.</li>
     <li><strong>Google Fonts:</strong> For typography rendering within the app.</li>
 </ul>
 
-<h2>Feedback & Email Communication</h2>
+<h2>Feedback &amp; Email Communication</h2>
 <p>FoodLens provides an optional feedback feature that allows you to send us comments or suggestions. When you use this feature:</p>
 <ul>
     <li>Your feedback message is sent via your device's default email application</li>
@@ -72,23 +84,23 @@
 <ul>
     <li>Food photos — for identifying food items and calculating nutritional values</li>
     <li>Food item names and portions — for recalculating nutritional values during editing or manual addition</li>
-    <li>Daily nutrition summaries — for generating personalized dietary advice</li>
+    <li>Daily nutrition summaries, your first name, goal, country and the habit you selected (unless you chose "Not sure") — for generating personalized dietary advice</li>
     <li>User-written text — for AI-assisted text correction in the feedback feature</li>
 </ul>
 <p>No other personal data is shared externally.</p>
 
-<h2>Subscription & Payments</h2>
+<h2>Subscription &amp; Payments</h2>
 <p>FoodLens offers optional Pro subscriptions managed through Google Play. All payment processing is handled by Google Play. We do not collect or store any payment information such as credit card numbers.</p>
 
 <h2>Children's Privacy</h2>
 <p>FoodLens is not intended for use by children under the age of 13. We do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe your child has provided us with personal data, please contact us so we can take appropriate action.</p>
 
 <h2>Your Rights</h2>
-<p>Since all data is stored locally on your device, you have full control over your information:</p>
+<p>Since your personal data is stored locally on your device, you have full control over your information:</p>
 <ul>
     <li><strong>Access:</strong> View all your data within the app at any time</li>
-    <li><strong>Deletion:</strong> Delete individual food items, clear meal history, or clear all app data through device settings</li>
-    <li><strong>Portability:</strong> Your data exists only on your device</li>
+    <li><strong>Deletion:</strong> Delete individual food items, clear meal history, or clear all app data through device settings. To delete the anonymous usage record on our server, email foodlenspro@gmail.com</li>
+    <li><strong>Portability:</strong> Your personal data exists only on your device</li>
 </ul>
 
 <h2>Advertisements</h2>
