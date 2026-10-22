@@ -13,7 +13,7 @@
 <body>
 <h1>FoodLens</h1>
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: October 4, 2026</p>
+<p class="updated">Last updated: October 22, 2026</p>
 
 <p>Codelantern ("we", "our", or "us") operates the FoodLens mobile application. This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our app.</p>
 
@@ -27,6 +27,7 @@
     <li><strong>Meal &amp; Nutrition Data:</strong> Food items, calorie counts, macronutrient values, and meal categorizations — including items added manually or edited by the user. All stored locally on your device.</li>
     <li><strong>AI-Generated Advice:</strong> Nutritional advice generated based on your daily intake. Stored locally on your device.</li>
     <li><strong>User-Submitted Text:</strong> When you use the feedback feature or the AI text correction feature, the text you enter is sent to a third-party AI service for processing. This text is not stored on any external server after processing is complete.</li>
+    <li><strong>Voice Entry Text (Pro):</strong> When you add a meal by voice, your speech is converted to text on your device by your phone's speech recognition service. Only the resulting text (the foods you described) is sent to our server for nutritional analysis. No audio is recorded, stored or transmitted by FoodLens. See "Voice Entry" below.</li>
     <li><strong>Anonymous Identifiers:</strong> An anonymous trial key and a random installation ID, used only to apply free-trial and daily usage limits. See "Device Identifier &amp; Usage Limits" below.</li>
 </ul>
 
@@ -36,16 +37,26 @@
     <li>To calculate personalized daily calorie and macronutrient targets</li>
     <li>To generate AI-powered nutritional advice based on your dietary intake</li>
     <li>To recalculate nutritional values when you edit or manually add food items</li>
+    <li>To list the foods you describe by voice and calculate their nutritional values (Pro)</li>
     <li>To correct text using AI when you use the feedback text correction feature</li>
     <li>To display statistics and progress tracking within the app</li>
     <li>To facilitate sending feedback emails through your device's email application</li>
     <li>To keep free features fair and prevent abuse</li>
 </ul>
 
+<h2>Voice Entry (Pro)</h2>
+<p>FoodLens offers an optional voice entry feature for Pro users. It uses your device's microphone only while you are using the "Ses ile ekle" (Add by voice) feature, after you grant microphone permission.</p>
+<ul>
+    <li>Your speech is converted to text by your phone's built-in speech recognition service (for example, Google). That service is provided by your device manufacturer or Google and is subject to their privacy policies.</li>
+    <li>FoodLens does not record, store or transmit audio. No sound reaches our server.</li>
+    <li>Only the transcribed text (the foods and amounts you described) is sent to our server for nutritional analysis, in the same way as foods you type manually. It is processed in real time and is not stored by us after processing.</li>
+    <li>You can review and edit the transcribed text before it is sent, and you can revoke the microphone permission at any time in your device settings. The app remains fully usable without it.</li>
+</ul>
+
 <h2>Data Storage &amp; Security</h2>
 <ul>
     <li>All personal profile data, meal history, and advice reports are stored locally on your device using SharedPreferences</li>
-    <li>No personal data is transmitted to or stored on external servers (except food photos during analysis, food item data during editing/adding, text during AI correction, data used for advice generation, and the anonymous identifiers described below)</li>
+    <li>No personal data is transmitted to or stored on external servers (except food photos during analysis, food item data during editing/adding, text you type or dictate when adding foods, text during AI correction, data used for advice generation, and the anonymous identifiers described below)</li>
     <li>All data sent to AI services is processed in real-time and is not retained by us after processing</li>
     <li>All data is transmitted over encrypted connections (HTTPS)</li>
     <li>Clearing app data or uninstalling the app permanently removes all information stored on your device</li>
@@ -83,7 +94,7 @@
 <p>The following data may be shared with AI processing services solely for the purpose of providing app functionality:</p>
 <ul>
     <li>Food photos — for identifying food items and calculating nutritional values</li>
-    <li>Food item names and portions — for recalculating nutritional values during editing or manual addition</li>
+    <li>Food item names and portions — for recalculating nutritional values during editing, manual addition or voice entry</li>
     <li>Daily nutrition summaries, your first name, goal, country and the habit you selected (unless you chose "Not sure") — for generating personalized dietary advice</li>
     <li>User-written text — for AI-assisted text correction in the feedback feature</li>
 </ul>
